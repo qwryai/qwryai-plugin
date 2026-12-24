@@ -1,0 +1,50 @@
+{
+  "name": "qwryai-customer-support",
+  "version": "1.0.0",
+  "description": "For support teams on QwryAI: weekly reports, knowledge gaps, policy changes, launch updates, shift handoffs, bug clusters and procedures.",
+  "author": {
+    "name": "QwryAI",
+    "url": "https://www.qwryai.com",
+    "email": "support@qwryai.com"
+  },
+  "homepage": "https://www.qwryai.com",
+  "repository": "https://github.com/qwryai/qwryai-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.qwryai.com/privacy-policy",
+  "keywords": [
+    "customer support",
+    "support report",
+    "help desk",
+    "knowledge base",
+    "procedures",
+    "customer service"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "QwryAI Customer Support",
+    "shortDescription": "Skills for support teams",
+    "longDescription": "Skills for support teams that run on QwryAI. Write a support report, close knowledge gaps, roll a policy change out everywhere, get an agent ready for a launch, hand over a shift, group tickets about the same bug and build step-by-step procedures. Changes are shown first and saved only after you approve them. Requires a QwryAI account with a paid plan.",
+    "developerName": "QwryAI",
+    "category": "Productivity",
+    "capabilities": [
+      "Weekly and monthly support reports",
+      "Find and answer knowledge gaps",
+      "Roll out policy changes and launches",
+      "Shift handoffs and bug clusters",
+      "Build procedures"
+    ],
+    "defaultPrompt": [
+      "Write this week's support report for leadership.",
+      "What could the agent not answer this month?",
+      "Write the shift handoff."
+    ],
+    "websiteURL": "https://www.qwryai.com",
+    "supportURL": "https://www.qwryai.com/docs/developer-guides/mcp/",
+    "privacyPolicyURL": "https://www.qwryai.com/privacy-policy",
+    "termsOfServiceURL": "https://www.qwryai.com/terms",
+    "brandColor": "#18181B",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

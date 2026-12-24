@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "qwryai": {
+      "type": "http",
+      "url": "https://api.qwryai.com/mcp-oauth"
+    }
+  }
+}

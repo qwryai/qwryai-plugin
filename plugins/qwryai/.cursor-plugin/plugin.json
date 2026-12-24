@@ -1,0 +1,28 @@
+{
+  "name": "qwryai",
+  "displayName": "QwryAI",
+  "version": "1.0.0",
+  "description": "Run your QwryAI agents in plain words: teach them, fix wrong answers, change how they behave, read conversations and work the help desk.",
+  "author": {
+    "name": "QwryAI",
+    "email": "support@qwryai.com"
+  },
+  "homepage": "https://www.qwryai.com/docs/developer-guides/mcp/",
+  "repository": "https://github.com/qwryai/qwryai-plugin",
+  "license": "MIT",
+  "keywords": [
+    "customer support",
+    "customer service",
+    "help desk",
+    "ai agent",
+    "chatbot",
+    "live chat",
+    "knowledge base",
+    "shopify",
+    "whatsapp",
+    "conversation analytics"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

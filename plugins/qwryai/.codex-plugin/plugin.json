@@ -1,0 +1,56 @@
+{
+  "name": "qwryai",
+  "version": "1.0.0",
+  "description": "Run your QwryAI agents in plain words: teach them, fix wrong answers, change how they behave, read conversations and work the help desk.",
+  "author": {
+    "name": "QwryAI",
+    "url": "https://www.qwryai.com",
+    "email": "support@qwryai.com"
+  },
+  "homepage": "https://www.qwryai.com",
+  "repository": "https://github.com/qwryai/qwryai-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.qwryai.com/privacy-policy",
+  "keywords": [
+    "customer support",
+    "customer service",
+    "help desk",
+    "ai agent",
+    "chatbot",
+    "live chat",
+    "knowledge base",
+    "shopify",
+    "whatsapp",
+    "conversation analytics"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "QwryAI",
+    "shortDescription": "AI support agents & help desk",
+    "longDescription": "QwryAI runs AI agents that answer customers on your website, WhatsApp, Instagram, Messenger, email and phone, with a help desk for your team.\n\nConnect your QwryAI workspace and work on it in plain words:\n- Check how an agent is doing and what needs your attention\n- Find wrong answers in real conversations, see the cause and fix it\n- Teach an agent new facts, or correct old ones\n- Change its instructions, greeting, model and look\n- See what customers ask about, by topic and channel\n- Go through help desk tickets and draft replies\n- Build and change Actions and procedures\n\nChanges to your agent are shown to you first, with the text before and after, and are saved only after you approve them. The connection can never do more than your own role in the workspace, and you choose its permissions when you sign in.\n\nTicket replies, new agents and the list of captured leads are handled in the QwryAI dashboard, not here. Requires a QwryAI account with a paid plan.",
+    "developerName": "QwryAI",
+    "category": "Productivity",
+    "capabilities": [
+      "Check agent health, ratings, escalations and credits",
+      "Find and fix wrong or missing answers",
+      "Add and correct the knowledge an agent answers from",
+      "Change instructions, greeting, model and appearance",
+      "Search conversations and report topics and trends",
+      "Read help desk tickets and draft replies",
+      "Build and change Actions and procedures"
+    ],
+    "defaultPrompt": [
+      "How are my agents doing this week?",
+      "Which questions could my agent not answer?",
+      "Our return window is now 45 days. Update my agent."
+    ],
+    "websiteURL": "https://www.qwryai.com",
+    "supportURL": "https://www.qwryai.com/docs/developer-guides/mcp/",
+    "privacyPolicyURL": "https://www.qwryai.com/privacy-policy",
+    "termsOfServiceURL": "https://www.qwryai.com/terms",
+    "brandColor": "#18181B",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

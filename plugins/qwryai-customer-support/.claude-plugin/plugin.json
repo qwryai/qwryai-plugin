@@ -1,0 +1,23 @@
+{
+  "name": "qwryai-customer-support",
+  "displayName": "QwryAI Customer Support",
+  "version": "1.0.0",
+  "description": "For support teams on QwryAI: weekly reports, knowledge gaps, policy changes, launch updates, shift handoffs, bug clusters and procedures.",
+  "author": {
+    "name": "QwryAI",
+    "url": "https://www.qwryai.com",
+    "email": "support@qwryai.com"
+  },
+  "homepage": "https://www.qwryai.com",
+  "repository": "https://github.com/qwryai/qwryai-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.qwryai.com/privacy-policy",
+  "keywords": [
+    "customer support",
+    "support report",
+    "help desk",
+    "knowledge base",
+    "procedures",
+    "customer service"
+  ]
+}

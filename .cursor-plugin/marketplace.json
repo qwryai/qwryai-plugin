@@ -1,0 +1,27 @@
+{
+  "name": "qwryai",
+  "owner": {
+    "name": "QwryAI",
+    "email": "support@qwryai.com"
+  },
+  "metadata": {
+    "description": "QwryAI plugins for customer support and sales teams"
+  },
+  "plugins": [
+    {
+      "name": "qwryai",
+      "source": "./plugins/qwryai",
+      "description": "Run your QwryAI agents in plain words: teach them, fix wrong answers, change how they behave, read conversations and work the help desk."
+    },
+    {
+      "name": "qwryai-customer-support",
+      "source": "./plugins/qwryai-customer-support",
+      "description": "For support teams on QwryAI: weekly reports, knowledge gaps, policy changes, launch updates, shift handoffs, bug clusters and procedures."
+    },
+    {
+      "name": "qwryai-sales",
+      "source": "./plugins/qwryai-sales",
+      "description": "For sales teams on QwryAI: find buying signals in conversations, prepare calls, draft follow-ups, improve answers to objections and set up lead capture."
+    }
+  ]
+}

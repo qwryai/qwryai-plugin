@@ -1,0 +1,27 @@
+{
+  "name": "qwryai",
+  "displayName": "QwryAI",
+  "version": "1.0.0",
+  "description": "Run your QwryAI agents in plain words: teach them, fix wrong answers, change how they behave, read conversations and work the help desk.",
+  "author": {
+    "name": "QwryAI",
+    "url": "https://www.qwryai.com",
+    "email": "support@qwryai.com"
+  },
+  "homepage": "https://www.qwryai.com",
+  "repository": "https://github.com/qwryai/qwryai-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.qwryai.com/privacy-policy",
+  "keywords": [
+    "customer support",
+    "customer service",
+    "help desk",
+    "ai agent",
+    "chatbot",
+    "live chat",
+    "knowledge base",
+    "shopify",
+    "whatsapp",
+    "conversation analytics"
+  ]
+}

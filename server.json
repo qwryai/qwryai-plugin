@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.qwryai/qwryai",
+  "title": "QwryAI",
+  "description": "Run QwryAI support agents: knowledge, conversations, tickets, Actions and procedures.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.qwryai.com",
+  "repository": {
+    "url": "https://github.com/qwryai/qwryai-plugin",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.qwryai.com/mcp-oauth"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "qwryai-sales",
+  "displayName": "QwryAI Sales",
+  "version": "1.0.0",
+  "description": "For sales teams on QwryAI: find buying signals in conversations, prepare calls, draft follow-ups, improve answers to objections and set up lead capture.",
+  "author": {
+    "name": "QwryAI",
+    "url": "https://www.qwryai.com",
+    "email": "support@qwryai.com"
+  },
+  "homepage": "https://www.qwryai.com",
+  "repository": "https://github.com/qwryai/qwryai-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.qwryai.com/privacy-policy",
+  "keywords": [
+    "sales",
+    "lead capture",
+    "lead qualification",
+    "buying signals",
+    "call prep",
+    "customer conversations"
+  ]
+}

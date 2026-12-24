@@ -1,0 +1,50 @@
+{
+  "name": "qwryai-sales",
+  "version": "1.0.0",
+  "description": "For sales teams on QwryAI: find buying signals in conversations, prepare calls, draft follow-ups, improve answers to objections and set up lead capture.",
+  "author": {
+    "name": "QwryAI",
+    "url": "https://www.qwryai.com",
+    "email": "support@qwryai.com"
+  },
+  "homepage": "https://www.qwryai.com",
+  "repository": "https://github.com/qwryai/qwryai-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.qwryai.com/privacy-policy",
+  "keywords": [
+    "sales",
+    "lead capture",
+    "lead qualification",
+    "buying signals",
+    "call prep",
+    "customer conversations"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "QwryAI Sales",
+    "shortDescription": "Skills for sales teams",
+    "longDescription": "Skills for sales teams that run on QwryAI. Find visitors who showed buying intent, prepare for a call from what a prospect told your agent, draft a follow-up, improve answers to objections, report on the week and set an agent up to qualify visitors. Changes are shown first and saved only after you approve them. It drafts messages and never sends them. Requires a QwryAI account with a paid plan.",
+    "developerName": "QwryAI",
+    "category": "Productivity",
+    "capabilities": [
+      "Find conversations with buying intent",
+      "Prepare calls from past conversations",
+      "Draft follow-up messages",
+      "Improve answers to objections",
+      "Set up lead capture and booking"
+    ],
+    "defaultPrompt": [
+      "Who looked ready to buy this week?",
+      "Prepare me for my call with a prospect.",
+      "Set my agent up to qualify visitors."
+    ],
+    "websiteURL": "https://www.qwryai.com",
+    "supportURL": "https://www.qwryai.com/docs/developer-guides/mcp/",
+    "privacyPolicyURL": "https://www.qwryai.com/privacy-policy",
+    "termsOfServiceURL": "https://www.qwryai.com/terms",
+    "brandColor": "#18181B",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}
